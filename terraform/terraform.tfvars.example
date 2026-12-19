@@ -1,0 +1,6 @@
+folder_id          = "b1gpe7bdr7lts5g4ktpv"
+bucket_name        = "photos.vvot22.itiscl.ru"
+domain             = "vvot22.itiscl.ru"
+dns_zone_id        = "photos.vvot22.itiscl.ru"
+existing_zone_name = "vvot22-zone"
+cert_id            = ""  # Заполнить позже, когда выдадут сертификат

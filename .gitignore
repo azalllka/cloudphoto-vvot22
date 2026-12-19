@@ -1,0 +1,49 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.user
+*.suo
+.env
+*.tfstate
+*.tfstate.*
+dist/
+.terraform/
+.terraform.lock.hcl
+terraform/terraform.tfvars
+terraform/crash.log
+sample-photos/*
+!sample-photos/.gitkeep
+
+# .NET
+**/bin/
+**/obj/
+.vs/
+.vscode/
+
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/terraform.tfvars
+**/*.tfvars.json
+**/crash.log
+**/crash.*.log
+!**/.terraform.lock.hcl
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local files and build output
+dist/
+downloaded-photos/
+sample-photos/
+video-download/
+video-one/
+.DS_Store
+test-photos/
